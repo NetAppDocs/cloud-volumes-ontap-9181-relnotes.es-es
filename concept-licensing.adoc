@@ -1,0 +1,41 @@
+---
+sidebar: sidebar 
+permalink: concept-licensing.html 
+keywords: freemium, professional, essential, licensing, licenses, cloud volumes ontap charging, cloud volumes ontap licenses, cloud volumes ontap licensing, cvo licenses, cvo licensing, byol, bring your own license, paygo, pay as you go 
+summary: Hay varias opciones de licencia disponibles para Cloud Volumes ONTAP. Cada opción te permite elegir una configuración que se adapte a tus necesidades. 
+---
+= Descripción general del modelo de licencia para Cloud Volumes ONTAP
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+Hay varias opciones de licencia disponibles para Cloud Volumes ONTAP. Cada opción te permite elegir un modelo de consumo que se adapte a tus necesidades.
+
+Las siguientes opciones de licencia están disponibles para nuevos clientes.
+
+Paquetes de licencias basados en la capacidad:: Las licencias basadas en capacidad te permiten pagar por Cloud Volumes ONTAP por TiB de capacidad. La licencia está asociada a tu cuenta de NetApp y te permite cargar varios sistemas contra la licencia, siempre que haya suficiente capacidad disponible a través de la licencia.
++
+--
+Las licencias basadas en capacidad están disponibles en forma de _paquete_. Cuando despliegas un sistema Cloud Volumes ONTAP, puedes elegir entre varios paquetes de licencias según las necesidades de tu negocio.
+
+--
+
+
+https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-licensing.html#packages["Paquetes"^] https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-licensing-charging.html["Más información sobre las licencias basadas en capacidad"^]
+
+Keystone Flex Subscription:: Un servicio de pago por suscripción a medida que creces que ofrece una experiencia de nube híbrida sin fisuras para quienes prefieren los modelos de consumo de OpEx en lugar de CapEx por adelantado o el alquiler.
++
+--
+El cobro se basa en el tamaño de tu capacidad comprometida para uno o más pares Cloud Volumes ONTAP HA en tu suscripción Keystone Flex.
+
+--
+
+
+El anterior modelo de licencia por nodo sigue estando disponible para los clientes existentes que ya han adquirido una licencia o que tienen una suscripción activa de marketplace.
+
+https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-licensing.html["Conoce más sobre estas opciones de licencia"^]
