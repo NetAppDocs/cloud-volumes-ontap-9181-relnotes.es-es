@@ -20,6 +20,17 @@ Para conocer las funciones de Cloud Volumes ONTAP que se han introducido en las 
 
 
 
+[[9-18-1p8hf1-2-november-2026]]
+== 9.18.1P8HF1 (2 de noviembre de 2026)
+
+El parche 9.18.1P8HF1 ya está disponible para Cloud Volumes ONTAP para todos los proveedores de nube. Este parche es compatible con la corrección urgente de ONTAP para la versión 9.18.1.
+
+Para tus sistemas Cloud Volumes ONTAP, es posible que NetApp Console te pida actualizar a esta corrección urgente. Sin embargo, esta corrección urgente solo es compatible cuando la versión del agente de NetApp Console es la 4.12.0 o posterior. Si la versión del agente de NetApp Console es anterior a la 4.12.0, ignora el mensaje.
+
+link:https://docs.netapp.com/us-en/console-setup-admin/whats-new.html#console-agent-4-12-0["Agente de Console 4.12.0"^]
+
+
+
 [[9-18-1-p8-30-october-2026]]
 == 9.18.1 P8 (30 de octubre de 2026)
 
